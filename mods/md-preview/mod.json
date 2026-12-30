@@ -1,0 +1,10 @@
+{
+  "place": "none",
+  "title": "Markdown preview",
+  "focusable": true,
+  "overlay": { "kind": "dialog", "width": 1400, "height": 0.86 },
+  "link_handlers": [{ "kind": "file", "pattern": "(?i)\\.(md|markdown|mdx)$" }],
+  "palette": [
+    { "title": "Markdown preview", "command": "mod.open", "args": { "name": "md-preview" }, "words": "markdown md preview 預覽 文件 readme" }
+  ]
+}
